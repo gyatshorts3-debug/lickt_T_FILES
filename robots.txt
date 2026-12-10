@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lickt-t-files.onrender.com/sitemap.xml
